@@ -21,7 +21,7 @@ Molecular Docking and Interaction Studies of Identified Abscisic Acid Receptors 
 
 ---
 
-## Reports and software (not peer-reviewed)
+## Reports and software 
 
 ### 2026
 
