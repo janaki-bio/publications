@@ -1,11 +1,9 @@
 # publications
-This repository contains supporting materials, data summaries, and scripts related to my peer-reviewed publications in computational biology and bioinformatics. 
+This repository lists my peer-reviewed publications, reports and software in computational biology and bioinformatics.
 
-## 2026
+## Peer-reviewed publications
 
-**Balasubramanian, J.** (2026). What do mRNA-based predictions of microRNA expression measure? An attribution analysis of 337 miRNA precursors in TCGA breast tumours (Version 1.0) [Computer software]. 🔗[https://doi.org/10.5281/zenodo.24032845](https://doi.org/10.5281/zenodo.24032845)
-
-## 2025
+### 2025
 
 **Behrens T, Balasubramanian J, Ivask M, Nõmm M, Kavak A, Secher JB, Kadarmideen HN, Rabaglino MB.**
 In vitro processes alter the embryonic disc epigenome and transcriptome in the pre-implantation elongated bovine embryo.
@@ -14,12 +12,25 @@ In vitro processes alter the embryonic disc epigenome and transcriptome in the p
 
 ---
 
-## 2021
+### 2021
 
 **Niranjan V, Rao A, Janaki B, Uttarkar A, Setlur AS, Chandrashekar K, Udayakumar M.**
 Molecular Docking and Interaction Studies of Identified Abscisic Acid Receptors in Oryza sativa: An In-Silico Perspective on Comprehending Stress Tolerance Mechanisms.
 *Current Genomics*, 2021 Dec 31;22(8):607–619.
 🔗 [doi: 10.2174/1389202923666211222161006](https://doi.org/10.2174/1389202923666211222161006) | PMID: 35386188 | PMCID: PMC8922326
+
+---
+
+## Reports and software (not peer-reviewed)
+
+### 2026
+
+**Balasubramanian, J.** (2026).
+What do mRNA-based predictions of microRNA expression measure? An attribution analysis of 337 miRNA precursors in TCGA breast tumours (Version 1.0) [Report and code].
+*Zenodo*.
+🔗 [doi: 10.5281/zenodo.24032845](https://doi.org/10.5281/zenodo.24032845) | [GitHub](https://github.com/janaki-bio/mirna_mrna_research)
+
+Shows that mRNA-based miRNA predictions in TCGA breast tumours are inflated by shared sequencing batches, and that host-gene, locus and tumour-state models reproduce most of the remaining accuracy.
 
 ---
 
@@ -36,4 +47,4 @@ Curated 60+ research papers on SARS-CoV-2 for [CovidKosha](https://covidkosha.or
 
 ---
 
-*Last updated: June 2026*
+*Last updated: November 2026*
