@@ -26,6 +26,13 @@ Molecular Docking and Interaction Studies of Identified Abscisic Acid Receptors 
 ### 2026
 
 **Balasubramanian, J.** (2026).
+Does ambient-RNA correction protect group comparisons in single-cell data? A ground-truth benchmark (Version 1.0.0) [Computer software].
+*Zenodo*.
+🔗 [doi: 10.5281/zenodo.24650593](https://doi.org/10.5281/zenodo.24650593) | [GitHub](https://github.com/janaki-bio/ambient-rna-contamination-benchmark)
+
+Ground-truth benchmark of ambient-RNA correction (SoupX, DecontX, FastCAR and OSCA methods) for sample-level group comparisons in single-cell RNA-seq, built on 11 mouse embryo samples with planted differences and ambient RNA added to one group. Corrections removed nearly all false differences caused by the added ambient RNA when the empty-droplet profile matched the ambient RNA in cells, but left most of them when the two differed strongly.
+
+**Balasubramanian, J.** (2026).
 IVP vs IVV day-15 bovine conceptuses: embryonic disc and extra-embryonic membrane RNA-seq analysis (Version 1.0.0) [Computer software].
 *Zenodo*.
 🔗 [doi: 10.5281/zenodo.24579460](https://doi.org/10.5281/zenodo.24579460) | [GitHub](https://github.com/janaki-bio/ivp-conceptus-rnaseq)
